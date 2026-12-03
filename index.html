@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Какая детская травма управляет вашими отношениями</title>
+<meta name="description" content="15 коротких ситуаций из жизни. Тест психолога Галины Юсифовой, займет 5 минут.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Какая детская травма управляет вашими отношениями">
+<meta property="og:description" content="15 коротких ситуаций из жизни. Тест психолога Галины Юсифовой, займет 5 минут.">
+<meta property="og:image" content="https://polinkalinka.github.io/test-travmy/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://polinkalinka.github.io/test-travmy/">
+<meta name="theme-color" content="#F6F0EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F0EA; --card:#FFFDFB; --ink:#3A2A2F; --muted:#7D6B70;
+    --accent:#8A4F5E; --accent-soft:#EFDDE1; --line:#E7DAD3; --sage:#9BAE9A;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg)}
+  body{font-family:Manrope,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);
+    font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh}
+  .wrap{max-width:520px;margin:0 auto;padding:24px 16px 40px}
+  h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.25}
+  .screen{display:none}
+  .screen.on{display:block;animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 22px}
+  .kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .cover h1{font-size:30px;margin:14px 0 14px}
+  .cover p{color:var(--muted)}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 26px}
+  .pill{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+  .btn{display:block;width:100%;min-height:54px;border:0;border-radius:14px;background:var(--accent);color:#fff;
+    font:600 17px Manrope,system-ui,sans-serif;cursor:pointer;padding:14px 18px;text-align:center;text-decoration:none}
+  .btn:active{transform:scale(.99)}
+  .btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+  .author{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--muted);font-size:15px}
+  .mono{width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-family:Lora,serif;font-weight:600;font-size:18px;flex:none}
+  .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;min-height:44px}
+  .back{background:none;border:0;color:var(--muted);font:500 15px Manrope,sans-serif;cursor:pointer;padding:10px 4px;min-height:44px}
+  .back[hidden]{visibility:hidden;display:block}
+  .count{color:var(--muted);font-size:14px}
+  .bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:22px}
+  .bar i{display:block;height:100%;background:var(--accent);border-radius:6px;transition:width .3s}
+  .q h2{font-size:23px;margin-bottom:20px}
+  .opts{display:flex;flex-direction:column;gap:10px}
+  .opt{display:block;width:100%;min-height:56px;text-align:left;background:var(--card);border:1.5px solid var(--line);
+    border-radius:14px;padding:14px 16px;font:500 16px/1.4 Manrope,system-ui,sans-serif;color:var(--ink);cursor:pointer}
+  .opt:hover{border-color:#CFB6BD}
+  .opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+  .res h1{font-size:27px;margin:10px 0 6px}
+  .slogan{font-family:Lora,serif;font-size:19px;color:var(--accent);margin-bottom:14px}
+  .res h3{font-size:19px;margin:26px 0 10px}
+  .res p{margin-bottom:10px}
+  .res ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+  .res li{position:relative;padding-left:22px}
+  .res li:before{content:"";position:absolute;left:4px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--sage)}
+  .steps li:before{background:var(--accent)}
+  .chart{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+  .row .lbl{display:flex;justify-content:space-between;font-size:15px;margin-bottom:5px}
+  .row .lbl b{font-weight:600}
+  .track{height:10px;background:var(--line);border-radius:10px;overflow:hidden}
+  .track i{display:block;height:100%;background:#C9A8B1;border-radius:10px;width:0;transition:width .8s ease}
+  .row.main .track i{background:var(--accent)}
+  .note{background:var(--accent-soft);border-radius:16px;padding:18px;margin:26px 0 18px}
+  .note p:last-child{margin-bottom:0}
+  .actions{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+  .small{font-size:14px;color:var(--muted);margin-top:22px}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;
+    padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+  .toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="screen cover" id="s-cover">
+    <div class="card">
+      <div class="kicker">Тест психолога</div>
+      <h1>Какая детская травма управляет вашими отношениями</h1>
+      <p>15 коротких ситуаций из жизни. Выбирайте то, что вы правда делаете, а не как «правильно».</p>
+      <div class="meta"><span class="pill">5 минут</span><span class="pill">15 вопросов</span></div>
+      <button class="btn" id="start">Начать</button>
+      <div class="author"><div class="mono">Г</div><div>Галина Юсифова, клинический психолог</div></div>
+    </div>
+  </section>
+
+  <section class="screen q" id="s-q">
+    <div class="top">
+      <button class="back" id="back">&larr; Назад</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="bar"><i id="barfill"></i></div>
+    <h2 id="qtext"></h2>
+    <div class="opts" id="opts"></div>
+  </section>
+
+  <section class="screen res" id="s-res">
+    <div class="card">
+      <div class="kicker">Ваша ведущая травма</div>
+      <h1 id="r-title"></h1>
+      <div class="slogan" id="r-slogan"></div>
+      <p id="r-core"></p>
+
+      <h3>Как это проявляется</h3>
+      <ul id="r-scenes"></ul>
+
+      <h3>Откуда это</h3>
+      <p id="r-origin"></p>
+
+      <h3>С чего начать сегодня</h3>
+      <ul class="steps" id="r-steps"></ul>
+
+      <h3>Все пять травм у вас</h3>
+      <p class="count" style="margin-bottom:12px">У большинства людей выражено несколько травм. Вторая и третья по силе тоже о вас.</p>
+      <div class="chart" id="chart"></div>
+
+      <div class="note">
+        <p><b>Это не приговор.</b> То, чего не хватило, можно добрать во взрослом возрасте.</p>
+        <p>В Telegram-канале я пишу о том, как детский опыт проявляется в отношениях, и даю упражнения, которые можно делать каждый день.</p>
+      </div>
+
+      <div class="actions">
+        <a class="btn" id="cta" href="https://t.me/+omoZTARnqMthNDc6" target="_blank" rel="noopener">Перейти в канал Галины</a>
+        <button class="btn ghost" id="share">Поделиться тестом</button>
+        <button class="btn ghost" id="again">Пройти заново</button>
+      </div>
+
+      <p class="small">Тест помогает заметить свои реакции. Диагноз ставит только специалист на личной встрече.</p>
+    </div>
+  </section>
+
+</div>
+<div class="toast" id="toast">Ссылка скопирована</div>
+
+<script>
+// Статистика: Google-таблица «Тест детские травмы - ответы». Пусто = ничего не отправляется.
+var STATS_WEBHOOK = 'https://script.google.com/macros/s/AKfycbxzGoE6VRrI006ev7m6fSuK80-aNjeSzmPIB3mxReh6BzVqSAInNEQdwnCtXBtKzF6UwQ/exec';
+var CHANNEL = 'https://t.me/+omoZTARnqMthNDc6';
+var STORE = 'test-travmy-v1';
+
+// O - отвергнутого, P - покинутого, U - униженного, R - предательства, N - несправедливости
+var ORDER = ['O','P','U','R','N'];
+var NAMES = {O:'Отвергнутого', P:'Покинутого', U:'Униженного', R:'Предательства', N:'Несправедливости'};
+
+var Q = [
+ ['Он задерживается и не пишет уже час. Вы...', {
+  O:'Делаю вид, что мне все равно. Не нужна - и ладно',
+  P:'Пишу еще и еще, ничем не могу заняться, пока не ответит',
+  U:'Думаю, что сама в чем-то виновата, и на всякий случай грею ужин',
+  R:'Смотрю, когда он был в сети, звоню его другу',
+  N:'Держу лицо. Скажу «ничего страшного», хотя внутри кипит'}],
+ ['Вы поссорились. Чаще всего вы...', {
+  O:'Замолкаю и ухожу в другую комнату',
+  P:'Первой иду мириться, даже если не виновата, лишь бы он не ушел',
+  U:'Соглашаюсь, что я плохая, и потом долго себя грызу',
+  R:'Доказываю до конца. Уступить - значит проиграть',
+  N:'Говорю холодно и по фактам. Слез он не увидит'}],
+ ['Он говорит: «Ты сегодня очень красивая». Вы...', {
+  O:'Не верю. Хочется спрятаться',
+  P:'Радуюсь и сразу думаю: а завтра скажет?',
+  U:'Смущаюсь: «да ладно, я даже не накрашена»',
+  R:'Прикидываю, к чему это он',
+  N:'Говорю «спасибо» и сразу вижу, что во мне еще не так'}],
+ ['Вы заболели, и вам нужна помощь. Вы...', {
+  O:'Никому не скажу, отлежусь одна',
+  P:'Прошу. Если откажут, услышу «ты мне не нужна»',
+  U:'Прошу и десять раз извиняюсь, что напрягаю',
+  R:'Проще сделать самой: все равно никто не сделает как надо',
+  N:'Справлюсь сама. Просить - значит признать слабость'}],
+ ['Вы хотите провести выходные по-своему, у него другие планы. Вы...', {
+  O:'Ухожу в свое. Проще побыть одной, чем обсуждать',
+  P:'Отменяю свои планы, лишь бы быть вместе',
+  U:'Даже не говорю, чего хочу. Неловко',
+  R:'Продумываю все сама и ставлю его перед фактом',
+  N:'Предлагаю по-честному: суббота твоя, воскресенье мое'}],
+ ['Если вспомнить детство, чаще всего было так...', {
+  O:'То любили, то кричали. Никогда не знала, чего ждать',
+  P:'Мои чувства как будто не замечали, я часто была одна',
+  U:'Все решали за меня: что надеть, с кем дружить, куда поступать',
+  R:'Я рано стала опорой для мамы, было не до моих чувств',
+  N:'Критиковали за каждую ошибку, хвалили только за пятерки'}],
+ ['Когда становится очень близко, вы...', {
+  O:'Начинаю отдаляться и искать, к чему придраться',
+  P:'Растворяюсь в нем, и страшно, что это закончится',
+  U:'Боюсь показаться навязчивой, будто хочу слишком много',
+  R:'Хочу знать про него все: где, с кем, о чем думает',
+  N:'Держу чувства в руках, так надежнее'}],
+ ['Вы ошиблись на работе. Внутри...', {
+  O:'Хочется исчезнуть, чтобы никто не видел',
+  P:'Страшно, что ко мне изменится отношение',
+  U:'Стыдно. Неделю прокручиваю, как я опозорилась',
+  R:'Злюсь, что не проверила все сама. Больше никому не доверю',
+  N:'Ругаю себя жестче всех: «как я могла»'}],
+ ['Вечер, дела сделаны не до конца. Отдых для вас...', {
+  O:'Сериал или телефон, чтобы меня никто не трогал',
+  P:'Только рядом с ним. Одной тоскливо',
+  U:'Невозможен, пока все не сделано. Его надо заслужить',
+  R:'Возможен, только когда уверена, что ничего не упадет',
+  N:'Сначала доделаю как надо, иначе не успокоюсь'}],
+ ['Подруга два дня не отвечает на сообщение. Вы...', {
+  O:'Навязываться не буду. Отойду сама',
+  P:'Места себе не нахожу, пишу еще раз',
+  U:'Перечитываю, что написала. Наверное, глупость',
+  R:'Так и знала: когда нужна, ее нет',
+  N:'Думаю, что это некрасиво. Я бы так не поступила'}],
+ ['Он предлагает свой вариант отпуска или ремонта. Вы...', {
+  O:'Отхожу в сторону, пусть решает сам',
+  P:'Соглашаюсь на все, главное - вместе',
+  U:'Соглашаюсь, хотя хотела иначе. Сказать «я хочу» стыдно',
+  R:'Перепроверяю его план и в итоге делаю по-своему',
+  N:'Спорю, пока не докажу, как правильно'}],
+ ['Что вы чаще всего слышите от близких?', {
+  O:'«Ты закрытая, к тебе не подступиться»',
+  P:'«Ты слишком от него зависишь»',
+  U:'«Ты всем помогаешь, а о себе забываешь»',
+  R:'«Ты все контролируешь»',
+  N:'«Ты слишком строга к себе»'}],
+ ['Вам предлагают то, о чем вы давно мечтали: поездку или обучение. Вы...', {
+  O:'Отказываюсь заранее, чтобы не было больно, если не выйдет',
+  P:'Сначала спрошу его. Если он против, не поеду',
+  U:'Чувствую вину: тратить на себя, когда есть дела важнее?',
+  R:'Соглашаюсь, только если сама все спланирую',
+  N:'Соглашаюсь, только если заслужила'}],
+ ['Самое страшное в отношениях для вас...', {
+  O:'Что меня оттолкнут',
+  P:'Остаться одной, никому не нужной',
+  U:'Что мне станет стыдно за себя',
+  R:'Что меня обманут',
+  N:'Что со мной поступят несправедливо, а я буду выглядеть слабой'}],
+ ['Какая фраза больше всего про вас?', {
+  O:'«Мне проще уйти первой, чем ждать, что оттолкнут»',
+  P:'«Мне страшно, что я никому не нужна»',
+  U:'«Сначала все, потом я»',
+  R:'«Если я не проконтролирую, все развалится»',
+  N:'«Я должна справляться сама и без ошибок»'}]
+];
+
+// Порядок вариантов на экране (фиксированный, чтобы один тип не стоял всегда первым)
+var PERM = [
+ ['P','N','O','U','R'],['U','O','R','N','P'],['R','P','N','O','U'],['N','U','P','R','O'],['O','R','U','P','N'],
+ ['P','O','N','R','U'],['R','N','O','U','P'],['U','P','R','O','N'],['N','O','U','P','R'],['O','U','P','N','R'],
+ ['R','O','P','U','N'],['N','P','U','O','R'],['U','R','N','P','O'],['P','U','O','R','N'],['O','P','U','R','N']
+];
+
+var R = {
+ O:{slogan:'Проще уйти первой',
+  core:'Когда становится близко, вам хочется исчезнуть. Так безопаснее: если уйти первой, никто не оттолкнет.',
+  scenes:['В ссоре вы замолкаете и уходите в другую комнату.','Комплиментам не верите, ждете подвоха даже в хороших отношениях.','Когда все слишком хорошо, начинаете отдаляться.','Свое мнение держите при себе: «все равно не услышат».'],
+  origin:'Часто так бывает, если в детстве любовь была непредсказуемой. То обнимали, то кричали. Ребенок учится быть незаметным и не ждать хорошего. Не хватило предсказуемости.',
+  steps:['Когда захочется исчезнуть или выйти из разговора, останьтесь еще на 5 минут.','Скажите одну фразу о себе: «Мне сейчас важно...».','Заметьте, что после этого ничего страшного не случилось.']},
+ P:{slogan:'Только не уходи',
+  core:'Ваш самый большой страх - что вы никому не нужны. Ради близости вы готовы отказаться от себя.',
+  scenes:['Он не пишет час, и вы ничем не можете заняться.','Вы отменяете свои планы, чтобы быть вместе.','Первой идете мириться, даже если не виноваты.','Терпите то, что больно, лишь бы он остался.'],
+  origin:'Часто так бывает, если в детстве чувства ребенка не замечали и он много оставался один. Не хватило того, чтобы услышали.',
+  steps:['Когда хочется написать пятое сообщение, запишите на бумаге, что чувствуете, и подождите 30 минут.','Запланируйте один вечер на неделе только для себя.','Спросите себя: «Чего я хочу сейчас, если отложить его на минуту?»']},
+ U:{slogan:'Сначала все, потом я',
+  core:'Хотеть для себя кажется стыдным, отдых нужно заслужить. Вы удобная, а внутри копится усталость.',
+  scenes:['Вам сложно сказать «нет» и еще сложнее сказать «я хочу».','Вы извиняетесь, даже когда просите о малом.','Отдыхаете, только когда все сделано. То есть почти никогда.','В ссоре быстро соглашаетесь, что виноваты, и потом долго себя грызете.'],
+  origin:'Часто так бывает, если в детстве все решали за ребенка: что надеть, с кем дружить, куда поступать. Не хватило доверия.',
+  steps:['Сегодня одно «нет» без длинных объяснений.','20 минут отдыха, которые не нужно заслуживать.','Скажите близкому одно желание, начиная со слов «я хочу».']},
+ R:{slogan:'Все держу под контролем',
+  core:'Доверять страшно, поэтому вы все решаете и проверяете сами. Контроль кажется заботой, а внутри живет страх.',
+  scenes:['Он задержался, и вы проверяете, когда он был в сети.','Проще сделать самой, чем объяснять и перепроверять.','Обещаниям верите с трудом.','Вы опора для всех, и сил на себя уже нет.'],
+  origin:'Часто так бывает, если ребенок рано стал опорой для мамы или семьи. Не хватило права быть ребенком.',
+  steps:['Отдайте одно дело другому человеку и оставьте результат таким, какой получится.','Вместо проверки спросите словами: «Мне тревожно. Расскажи, как у тебя дела».','Заметьте, что держится и без вашего контроля.']},
+ N:{slogan:'Я справлюсь сама',
+  core:'Ошибаться и показывать слабость для вас под запретом. Снаружи вы спокойная и безупречная, внутри строгий критик.',
+  scenes:['Говорите «ничего страшного», а внутри кипит.','За ошибку ругаете себя жестче, чем кто-либо.','Просить о помощи для вас значит признать слабость.','Близкие слышат от вас факты, а чувства остаются при вас.'],
+  origin:'Часто так бывает, если в детстве критиковали за каждую ошибку и хвалили только за результат. Не хватило принятия.',
+  steps:['Сделайте одно дело «на 7 из 10» и оставьте так.','Скажите близкому человеку: «Мне сейчас тяжело».','Когда ругаете себя, спросите: «Я бы сказала так подруге?»']}
+};
+
+// ---------- состояние ----------
+function load(){ try{ return JSON.parse(localStorage.getItem(STORE)) || null; }catch(e){ return null; } }
+function save(){ try{ localStorage.setItem(STORE, JSON.stringify(st)); }catch(e){} }
+function sid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,8); }
+function getSrc(){ try{ return new URLSearchParams(location.search).get('src') || 'direct'; }catch(e){ return 'direct'; } }
+
+var st = load() || {answers:[], idx:0, started:false, done:false, sid:sid(), sent:false};
+if(st.answers.length > Q.length){ st = {answers:[], idx:0, started:false, done:false, sid:sid(), sent:false}; }
+var SRC = getSrc();
+
+function $(id){ return document.getElementById(id); }
+function show(id){
+  ['s-cover','s-q','s-res'].forEach(function(s){ $(s).classList.toggle('on', s===id); });
+  window.scrollTo(0,0);
+}
+
+// ---------- подсчет ----------
+function score(answers){
+  var s = {O:0,P:0,U:0,R:0,N:0};
+  answers.forEach(function(t){ if(s.hasOwnProperty(t)) s[t]++; });
+  return s;
+}
+function winner(answers){
+  var s = score(answers), max = Math.max.apply(null, ORDER.map(function(k){return s[k];}));
+  var top = ORDER.filter(function(k){ return s[k]===max; });
+  if(top.length===1) return top[0];
+  // ничья: решает самый поздний ответ за одного из лидеров (вопрос 15 - первым)
+  for(var i=answers.length-1;i>=0;i--){ if(top.indexOf(answers[i])>-1) return answers[i]; }
+  return top[0];
+}
+
+// ---------- вопросы ----------
+function renderQ(){
+  var i = st.idx, q = Q[i];
+  $('count').textContent = 'Вопрос ' + (i+1) + ' из ' + Q.length;
+  $('barfill').style.width = (i/Q.length*100) + '%';
+  $('back').hidden = false;
+  $('qtext').textContent = q[0];
+  var box = $('opts'); box.innerHTML = '';
+  PERM[i].forEach(function(t){
+    var b = document.createElement('button');
+    b.className = 'opt' + (st.answers[i]===t ? ' sel' : '');
+    b.textContent = q[1][t];
+    b.onclick = function(){ pick(t, b); };
+    box.appendChild(b);
+  });
+}
+var busy = false;
+function pick(t, el){
+  if(busy) return; busy = true;
+  el.classList.add('sel');
+  st.answers[st.idx] = t;
+  setTimeout(function(){
+    busy = false;
+    if(st.idx < Q.length-1){ st.idx++; save(); renderQ(); window.scrollTo(0,0); }
+    else { st.done = true; save(); renderRes(); }
+  }, 220);
+}
+
+// ---------- результат ----------
+function renderRes(){
+  var w = winner(st.answers), s = score(st.answers), r = R[w];
+  $('r-title').textContent = 'Травма ' + NAMES[w].toLowerCase();
+  $('r-slogan').textContent = '«' + r.slogan + '»';
+  $('r-core').textContent = r.core;
+  fill('r-scenes', r.scenes); fill('r-steps', r.steps);
+  $('r-origin').textContent = r.origin;
+  var ch = $('chart'); ch.innerHTML = '';
+  ORDER.slice().sort(function(a,b){ return (b===w)-(a===w) || s[b]-s[a]; }).forEach(function(k){
+    var pct = Math.round(s[k]/Q.length*100);
+    var row = document.createElement('div'); row.className = 'row' + (k===w ? ' main' : '');
+    row.innerHTML = '<div class="lbl"><span>' + NAMES[k] + '</span><b>' + pct + '%</b></div><div class="track"><i></i></div>';
+    ch.appendChild(row);
+    setTimeout(function(){ row.querySelector('i').style.width = pct + '%'; }, 60);
+  });
+  show('s-res');
+  sendStats(w, s);
+}
+function fill(id, arr){
+  var ul = $(id); ul.innerHTML = '';
+  arr.forEach(function(x){ var li = document.createElement('li'); li.textContent = x; ul.appendChild(li); });
+}
+
+// ---------- статистика ----------
+function sendStats(w, s){
+  if(!STATS_WEBHOOK || st.sent) return;
+  var data = {session_id: st.sid, src: SRC, result: NAMES[w], scores: s,
+    answers: st.answers.map(function(t,i){ return PERM[i].indexOf(t)+1; })};
+  try{
+    fetch(STATS_WEBHOOK, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain;charset=utf-8'}, body: JSON.stringify(data)});
+    st.sent = true; save();
+  }catch(e){}
+}
+$('cta').addEventListener('click', function(){
+  if(!STATS_WEBHOOK) return;
+  try{
+    var body = new Blob([JSON.stringify({session_id: st.sid, mark_cta:'да'})], {type:'text/plain;charset=utf-8'});
+    navigator.sendBeacon(STATS_WEBHOOK, body);
+  }catch(e){}
+});
+
+// ---------- кнопки ----------
+$('start').onclick = function(){ st.started = true; save(); show('s-q'); renderQ(); };
+$('back').onclick = function(){
+  if(st.idx > 0){ st.idx--; save(); renderQ(); }
+  else { show('s-cover'); }
+};
+$('again').onclick = function(){
+  st = {answers:[], idx:0, started:true, done:false, sid:sid(), sent:false}; save();
+  show('s-q'); renderQ();
+};
+$('share').onclick = function(){
+  var url = location.origin + location.pathname;
+  var data = {title:'Какая детская травма управляет вашими отношениями', text:'Прошла тест психолога Галины Юсифовой. Попробуйте:', url:url};
+  if(navigator.share){ navigator.share(data).catch(function(){}); return; }
+  var done = function(){ var t = $('toast'); t.classList.add('on'); setTimeout(function(){ t.classList.remove('on'); }, 1800); };
+  if(navigator.clipboard){ navigator.clipboard.writeText(url).then(done, done); }
+  else { var ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); }catch(e){} ta.remove(); done(); }
+};
+
+// ---------- старт ----------
+if(st.done && st.answers.length===Q.length){ renderRes(); }
+else if(st.started){ show('s-q'); renderQ(); }
+else { show('s-cover'); }
+</script>
+</body>
+</html>
