@@ -9,10 +9,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Какая детская травма управляет вашими отношениями">
 <meta property="og:description" content="15 коротких ситуаций из жизни. Тест психолога Галины Юсифовой, займет 5 минут.">
-<meta property="og:image" content="https://polinkalinka.github.io/test-travmy/og.png">
+<meta property="og:image" content="https://galina-yusifova.github.io/test-travmy/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://polinkalinka.github.io/test-travmy/">
+<meta property="og:url" content="https://galina-yusifova.github.io/test-travmy/">
 <meta name="theme-color" content="#F6F0EA">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -125,11 +125,14 @@
 
       <div class="note">
         <p><b>Это не приговор.</b> То, чего не хватило, можно добрать во взрослом возрасте.</p>
-        <p>В Telegram-канале я пишу о том, как детский опыт проявляется в отношениях, и даю упражнения, которые можно делать каждый день.</p>
+        <p>Хотите понять, как это работает именно у вас? Заполните короткую анкету на первичную диагностику. По ней я пойму, что происходит в вашей ситуации, и свяжусь с вами лично.</p>
+        <p>Не оставайтесь с этим одни. Анкета - безопасный первый шаг.</p>
       </div>
 
       <div class="actions">
-        <a class="btn" id="cta" href="https://t.me/+omoZTARnqMthNDc6" target="_blank" rel="noopener">Перейти в канал Галины</a>
+        <a class="btn" id="cta" href="https://forms.yandex.ru/u/6ad07793902902ba9846a826?utm_source=inst&amp;utm_medium=test&amp;utm_campaign=test_travmy" target="_blank" rel="noopener">Заполнить анкету</a>
+        <p class="count" style="margin:14px 0 4px">А еще в Telegram-канале я пишу о том, как детский опыт проявляется в отношениях, и даю упражнения на каждый день.</p>
+        <a class="btn ghost" id="cta-tg" href="https://t.me/+omoZTARnqMthNDc6" target="_blank" rel="noopener">Перейти в канал Галины</a>
         <button class="btn ghost" id="share">Поделиться тестом</button>
         <button class="btn ghost" id="again">Пройти заново</button>
       </div>
@@ -145,6 +148,9 @@
 // Статистика: Google-таблица «Тест детские травмы - ответы». Пусто = ничего не отправляется.
 var STATS_WEBHOOK = 'https://script.google.com/macros/s/AKfycbxzGoE6VRrI006ev7m6fSuK80-aNjeSzmPIB3mxReh6BzVqSAInNEQdwnCtXBtKzF6UwQ/exec';
 var CHANNEL = 'https://t.me/+omoZTARnqMthNDc6';
+// Анкета на первичную диагностику; utm_content = ведущий тип, utm_term = откуда пришли (src)
+var ANKETA = 'https://forms.yandex.ru/u/6ad07793902902ba9846a826?utm_source=inst&utm_medium=test&utm_campaign=test_travmy';
+var UTM_KEY = {O:'otvergnutogo', P:'pokinutogo', U:'unizhennogo', R:'predatelstva', N:'nespravedlivosti'};
 var STORE = 'test-travmy-v1';
 
 // O - отвергнутого, P - покинутого, U - униженного, R - предательства, N - несправедливости
@@ -354,6 +360,7 @@ function renderRes(){
     ch.appendChild(row);
     setTimeout(function(){ row.querySelector('i').style.width = pct + '%'; }, 60);
   });
+  $('cta').href = ANKETA + '&utm_content=' + UTM_KEY[w] + '&utm_term=' + encodeURIComponent(SRC);
   show('s-res');
   sendStats(w, s);
 }
@@ -372,13 +379,15 @@ function sendStats(w, s){
     st.sent = true; save();
   }catch(e){}
 }
-$('cta').addEventListener('click', function(){
+function markCta(){
   if(!STATS_WEBHOOK) return;
   try{
     var body = new Blob([JSON.stringify({session_id: st.sid, mark_cta:'да'})], {type:'text/plain;charset=utf-8'});
     navigator.sendBeacon(STATS_WEBHOOK, body);
   }catch(e){}
-});
+}
+$('cta').addEventListener('click', markCta);
+$('cta-tg').addEventListener('click', markCta);
 
 // ---------- кнопки ----------
 $('start').onclick = function(){ st.started = true; save(); show('s-q'); renderQ(); };
